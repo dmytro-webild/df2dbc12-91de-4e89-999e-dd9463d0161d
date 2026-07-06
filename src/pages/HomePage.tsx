@@ -41,9 +41,14 @@ export default function HomePage() {
     </SectionErrorBoundary>
   </div>
 
-  <div id="partner" data-section="partner">
+  <div id="partner" data-section="partner" className="w-content-width mx-auto py-24">
     <SectionErrorBoundary name="partner">
       <AboutPartner />
+      <img 
+        src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&q=80" 
+        alt="Partner" 
+        className="w-full rounded-2xl shadow-2xl object-cover aspect-video mt-12"
+      />
     </SectionErrorBoundary>
   </div>
 
