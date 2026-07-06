@@ -45,7 +45,7 @@ export default function HomePage() {
     <SectionErrorBoundary name="partner">
       <AboutPartner />
       <img 
-        src="https://storage.googleapis.com/webild/users/user_3FSyXKrS11KDmH0O5dc942jWKa0/uploaded-1783379666508-olf4a8k3.png" 
+        src="https://storage.googleapis.com/webild/users/user_3FSyXKrS11KDmH0O5dc942jWKa0/uploaded-1783379943981-h5rsrzxw.png" 
         alt="Partner" 
         className="w-full rounded-2xl shadow-2xl object-cover aspect-video mt-12"
       />
