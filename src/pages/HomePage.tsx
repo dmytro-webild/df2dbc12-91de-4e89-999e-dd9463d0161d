@@ -21,7 +21,7 @@ export default function HomePage() {
       description="We build high-converting websites and run Meta advertising campaigns that help contractors book more estimates, close more jobs, and grow their business."
       primaryButton={{
         text: "Book a Free Strategy Call",
-        href: "#contact",
+        href: "https://calendly.com/chrisglenn171/30min?back=1&month=2026-07",
       }}
       secondaryButton={{
         text: "View Our Services",
