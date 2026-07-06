@@ -1,4 +1,5 @@
 import AboutFeaturesSplit from '@/components/sections/about/AboutFeaturesSplit';
+import AboutPartner from '@/components/sections/about/AboutPartner';
 import ContactCta from '@/components/sections/contact/ContactCta';
 import FaqSplitMedia from '@/components/sections/faq/FaqSplitMedia';
 import FeaturesDetailedCards from '@/components/sections/features/FeaturesDetailedCards';
@@ -37,6 +38,12 @@ export default function HomePage() {
       ]}
       textAnimation="slide-up"
     />
+    </SectionErrorBoundary>
+  </div>
+
+  <div id="partner" data-section="partner">
+    <SectionErrorBoundary name="partner">
+      <AboutPartner />
     </SectionErrorBoundary>
   </div>
 
