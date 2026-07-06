@@ -334,7 +334,7 @@ export default function HomePage() {
       text="Let's build a marketing system that consistently brings qualified customers to your business."
       primaryButton={{
         text: "Book Free Strategy Call",
-        href: "#",
+        href: "https://calendly.com/chrisglenn171/30min?back=1&month=2026-07",
       }}
       secondaryButton={{
         text: "Get Started",
