@@ -43,12 +43,14 @@ export default function HomePage() {
 
   <div id="partner" data-section="partner" className="w-content-width mx-auto py-24">
     <SectionErrorBoundary name="partner">
-      <AboutPartner />
-      <img 
-        src="https://storage.googleapis.com/webild/users/user_3FSyXKrS11KDmH0O5dc942jWKa0/uploaded-1783379943981-h5rsrzxw.png" 
-        alt="Partner" 
-        className="w-full rounded-2xl shadow-2xl object-cover aspect-video mt-12"
-      />
+      <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <AboutPartner />
+        <img 
+          src="https://storage.googleapis.com/webild/users/user_3FSyXKrS11KDmH0O5dc942jWKa0/uploaded-1783379943981-h5rsrzxw.png" 
+          alt="Partner" 
+          className="w-full rounded-2xl shadow-2xl object-cover aspect-square lg:aspect-[4/5]"
+        />
+      </div>
     </SectionErrorBoundary>
   </div>
 
